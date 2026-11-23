@@ -1,6 +1,6 @@
 # INDICE — Rinvii pregiudiziali ex art. 363-bis c.p.c.
 
-> Ultimo aggiornamento: 2026-11-16 · Schede: 112
+> Ultimo aggiornamento: 2026-11-23 · Schede: 114
 > Fonte: pagina "Rinvii pregiudiziali" del sito della Corte Suprema di Cassazione.
 >
 > ⚠️ Sono questioni **pendenti**: non si citano come precedente. Servono a segnalare
@@ -8,6 +8,8 @@
 
 | Rinvio | Ordinanza | Ufficio remittente | Materia | Scheda |
 |---|---|---|---|---|
+| n. 7858/2026 | 2026-11-17 | Tribunale di Velletri | Risarcimento danni | `2026/RPC_7858_2026.md` |
+| n. 27814/2026 | 2026-11-12 | Tribunale di Brindisi | Mutui fondiari e procedure esecutive | `2026/RPC_27814_2026.md` |
 | (2026) | 2026-10-30 | Tribunale Napoli Nord | Contributi previdenza | `2026/RPC_2026_RPC53611.md` |
 | n. 30/2026 | 2026-10-22 | Corte dei Conti per la Regione Lombardia | Previdenza altro | `2026/RPC_30_2026.md` |
 | (2026) | 2026-10-14 | Corte d'Appello di Lecce | Lavoro | `2026/RPC_2026_RPC53205.md` |
@@ -260,6 +262,10 @@
 
 - **n. 86/2023** · ord. 2023-09-12 · Tribunale per i Minorenni di Lecce → [scheda](2023/RPC_86_2023.md)
 
+### Mutui fondiari e procedure esecutive
+
+- **n. 27814/2026** · ord. 2026-11-12 · Tribunale di Brindisi → [scheda](2026/RPC_27814_2026.md)
+
 ### Mutuo
 
 - **n. 9682/2026** · ord. 2026-08-25 · Tribunale di Napoli → [scheda](2026/RPC_9682_2026.md)
@@ -326,6 +332,10 @@
 
 - **rinvio 2025** · ord. 2025-02-12 · TAR Liguria → [scheda](2025/RPC_2025_RPC41536.md)
 - **rinvio 2025** · ord. 2025-02-12 · TAR Liguria → [scheda](2025/RPC_2025_RPC41540.md)
+
+### Risarcimento danni
+
+- **n. 7858/2026** · ord. 2026-11-17 · Tribunale di Velletri → [scheda](2026/RPC_7858_2026.md)
 
 ### Sanzioni amministrative
 

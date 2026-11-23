@@ -1,6 +1,6 @@
 # INDICE — Pronunce della Corte costituzionale
 
-> Ultimo aggiornamento: 2026-11-16 · Schede: 22442 · Fonte: open data ufficiale della Corte costituzionale
+> Ultimo aggiornamento: 2026-11-23 · Schede: 22442 · Fonte: open data ufficiale della Corte costituzionale
 > (dati.cortecostituzionale.it, licenza CC BY-SA 3.0). Schede senza epigrafe né testo
 > integrale (contengono dati delle parti): dispositivo, massime ufficiali e parametri,
 > con link alla scheda ufficiale per il testo completo.
@@ -49,7 +49,7 @@
 - **Ord. n. 167/2026** · dep. 2026-10-09 · massime: 0 → [scheda](2026/O_167_2026.md) — 1) dichiara la manifesta inammissibilità delle questioni di legittimità costituzionale degli artt. 18, comma 1
 - **Sent. n. 166/2026** · dep. 2026-10-09 · massime: 0 → [scheda](2026/S_166_2026.md) — dichiara non fondata la questione di legittimità costituzionale dell'art. 100 del decreto del Presidente della
 - **Sent. n. 165/2026** · dep. 2026-10-09 · massime: 0 → [scheda](2026/S_165_2026.md) — 1) dichiara che non spettava alla Camera dei deputati deliberare che le dichiarazioni rese da Vittorio Sgarbi,
-- **Sent. n. 164/2026** · dep. 2026-10-09 · massime: 0 → [scheda](2026/S_164_2026.md) — 1) dichiara l'illegittimità costituzionale degli artt. 4 e 5 della legge della Regione Emilia-Romagna 19 dicem
+- **Sent. n. 164/2026** · dep. 2026-10-09 · massime: 2 → [scheda](2026/S_164_2026.md) — 1) dichiara l'illegittimità costituzionale degli artt. 4 e 5 della legge della Regione Emilia-Romagna 19 dicem
 - **Sent. n. 163/2026** · dep. 2026-10-08 · massime: 0 → [scheda](2026/S_163_2026.md) — 1) dichiara l'illegittimità costituzionale dell'art. 5, comma 1, lettera b), della legge della Regione Puglia 
 - **Ord. n. 162/2026** · dep. 2026-10-06 · massime: 0 → [scheda](2026/O_162_2026.md) — 1) solleva, disponendone la trattazione innanzi a sé, questioni di legittimità costituzionale dell'art. 649 de
 - **Sent. n. 161/2026** · dep. 2026-10-06 · massime: 0 → [scheda](2026/S_161_2026.md) — dichiara non fondate le questioni di legittimità costituzionale dell'art. 8-bis della legge della Regione Pugl

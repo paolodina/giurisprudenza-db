@@ -1,12 +1,14 @@
 {
   "schema": "giurisprudenza-db/rpc/1",
-  "generato_il": "2026-11-16",
+  "generato_il": "2026-11-23",
   "tipo_fonte": "rinvio-pregiudiziale",
-  "totale_schede": 112,
+  "totale_schede": 114,
   "collezioni": {
     "2026": {
-      "schede": 19,
+      "schede": 21,
       "files": [
+        "2026/RPC_7858_2026.md",
+        "2026/RPC_27814_2026.md",
         "2026/RPC_2026_RPC53611.md",
         "2026/RPC_30_2026.md",
         "2026/RPC_2026_RPC53205.md",

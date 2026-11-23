@@ -1,6 +1,6 @@
 # INDICE — Pronunce civili segnalate
 
-> Ultimo aggiornamento: 2026-11-16 · Schede: 317 (316 sentenze/ordinanze, 0 questioni SU)
+> Ultimo aggiornamento: 2026-11-23 · Schede: 318 (317 sentenze/ordinanze, 0 questioni SU)
 > Fonte: pagina "Giurisprudenza Civile" del sito della Corte Suprema di Cassazione.
 
 ## Pronunce per materia
@@ -281,6 +281,7 @@
 
 ### Lavoro pubblico
 
+- **Cass. Sez. IV n. 29594/2026** · dep. 2026-11-19 → [scheda](2026/Cass_29594_2026.md)
 - **Cass. Sez. IV n. 18590/2026** · dep. 2026-06-08 → [scheda](2026/Cass_18590_2026.md)
 - **Cass. Sez. IV n. 18156/2026** · dep. 2026-06-05 → [scheda](2026/Cass_18156_2026.md)
 - **Cass. Sez. IV n. 16525/2026** · dep. 2026-05-27 → [scheda](2026/Cass_16525_2026.md)
@@ -578,6 +579,7 @@
 
 | Pronuncia | Tipo | Sezione | Materia | Deposito / Udienza | Scheda |
 |---|---|---|---|---|---|
+| n. 29594/2026 | ordinanza-interlocutoria | Quarta | Lavoro pubblico | dep. 2026-11-19 | `2026/Cass_29594_2026.md` |
 | n. 28751/2026 | sentenza | Quarta | Processo del lavoro | dep. 2026-11-09 | `2026/Cass_28751_2026.md` |
 | n. 28669/2026 | sentenza | Sezioni Unite | Società | dep. 2026-11-09 | `2026/SU_28669_2026.md` |
 | n. 28296/2026 | sentenza | Sezioni Unite | Risarcimento danni | dep. 2026-11-03 | `2026/SU_28296_2026.md` |
